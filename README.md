@@ -11,7 +11,7 @@
 
 **Contacts:**
 [📧 demkin84@gmail.com](mailto:demkin84@gmail.com)
-[💼 Telegram @demki](https://alex_la12)
+[📱 Telegram @alex_la12](https://t.me/alex_la12)
 
 ---
 🚀 Look for projects in Data Analysis & Financial Modeling
